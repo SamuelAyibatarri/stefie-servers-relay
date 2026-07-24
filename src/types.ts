@@ -1,16 +1,20 @@
-// import { user, session } from "./db/schema";
-import { InferSelectModel } from "drizzle-orm";
-
-// Database Types
-// export type User = InferSelectModel<typeof user>;
-// export type Session = InferSelectModel<typeof session>;
-
+export interface StefieSecrets {
+  LIVEKIT_URL: string;                                                                                                                                                              
+  LIVEKIT_API_KEY: string;                                                                                                                                                    
+  LIVEKIT_API_SECRET: string;                                                                                                                                               
+  ASSEMBLYAI_API_KEY: string;                                                                                                                                              
+  NGROK_AUTH_TOKEN: string;
+}
 export interface Env {
   stefie_db: D1Database;
   REGISTRY: DurableObjectNamespace;
-  //   BETTER_AUTH_SECRET: string;
-  //   BETTER_AUTH_URL: string;
   ASSETS: Fetcher;
+  LIVEKIT_URL: string;                                                                                                                                                              
+  LIVEKIT_API_KEY: string;                                                                                                                                                    
+  LIVEKIT_API_SECRET: string;                                                                                                                                               
+  ASSEMBLYAI_API_KEY: string;                                                                                                                                              
+  NGROK_AUTH_TOKEN: string;
+  STEFIE_BOOT_TOKEN: string;
 }
 
 export type HonoEnv = {

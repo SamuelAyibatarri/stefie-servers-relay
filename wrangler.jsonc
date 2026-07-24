@@ -36,7 +36,7 @@
   "migrations": [
     {
       "tag": "v1",
-      "new_classes": ["BackendRegistry"],
+      "new_sqlite_classes": ["BackendRegistry"],
     },
   ],
   /**
